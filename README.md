@@ -102,6 +102,8 @@ I use the baseline as the status-quo comparison because many finance teams still
 
 ## Artifact snapshot
 
+Demo video: [YouTube walkthrough](https://youtu.be/bG4IWRYedTc)
+
 One sample input from [data/invoices/blue_orbit_marketing.txt](/Users/jingze.yang/Desktop/Generative%20AI/final/data/invoices/blue_orbit_marketing.txt):
 
 ```text
