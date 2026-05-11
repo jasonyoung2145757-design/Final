@@ -1,0 +1,14 @@
+MERIDIAN BIOLOGICS LAB SUPPLY
+Customer invoice 004991
+Invoice posted Apr 9 2026
+Payment due 04/30/2026
+Currency: USD
+PO Number: BIO-2026-17
+
+Reagent kit batch A12 .................... 1,780.00
+Dry ice handling ........................... 95.00
+Subtotal 1,875.00
+Tax 150.00
+Balance due 2,025.00
+
+billing@meridianbio.com

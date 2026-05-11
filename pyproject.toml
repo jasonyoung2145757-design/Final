@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "invoice-intake-assistant"
+version = "0.1.0"
+description = "A narrow GenAI workflow for extracting AP invoice fields from pasted invoice text."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "openai>=1.0.0",
+  "pydantic>=2.7.0",
+  "python-dotenv>=1.0.1",
+  "streamlit>=1.45.0",
+]
+
+[project.scripts]
+invoice-extract = "invoice_intake.cli:main"
+invoice-eval = "invoice_intake.evaluation:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

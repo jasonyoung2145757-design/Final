@@ -1,0 +1,15 @@
+Copperfield Freight LLC
+Freight Billing Summary
+Reference number CF-9910
+Billed on 2026-05-02
+Net 10
+For: Evergreen Foods
+
+Line haul - Newark to Albany ............. $860.00
+Fuel surcharge ........................... $74.00
+Accessorial - lift gate .................. $45.00
+Subtotal ................................. $979.00
+Tax ...................................... $0.00
+Total .................................... $979.00
+
+Support: invoices@copperfieldfreight.com

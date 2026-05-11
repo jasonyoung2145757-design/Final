@@ -1,0 +1,15 @@
+Northstar IT Services
+Invoice Number: NS-10482
+Invoice Date: 03/04/2026
+Due Date: 03/19/2026
+PO: PO-7781
+Bill To: Apex Health Labs
+
+Consulting sprint support, 32 hrs ........ $4,800.00
+Cloud monitoring add-on .................. $350.00
+Subtotal ................................. $5,150.00
+Sales Tax ................................ $412.00
+Total Due ................................ $5,562.00
+
+Terms: Net 15
+Remit questions: ar@northstarit.com
